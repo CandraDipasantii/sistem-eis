@@ -1,0 +1,168 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* EIS Executive Information System Design System
+All colors MUST be HSL. Professional corporate theme for executives.
+*/
+
+@layer base {
+  :root {
+    /* Corporate Background Colors */
+    --background: 240 10% 98%;
+    --foreground: 240 10% 9%;
+
+    /* Card System */
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 9%;
+
+    /* Popover System */
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 9%;
+
+    /* Corporate Blue Primary */
+    --primary: 220 85% 54%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 220 85% 48%;
+
+    /* Professional Secondary */
+    --secondary: 240 5% 96%;
+    --secondary-foreground: 240 10% 9%;
+
+    /* Muted Professional Tones */
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 4% 46%;
+
+    /* Executive Accent */
+    --accent: 220 85% 54%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Alert Colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Border and Input */
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 220 85% 54%;
+
+    /* Executive Dashboard Specific Colors */
+    --dashboard-bg: 240 10% 98%;
+    --dashboard-sidebar: 240 15% 15%;
+    --dashboard-sidebar-foreground: 240 5% 84%;
+    
+    /* KPI Colors */
+    --kpi-excellent: 142 71% 45%;
+    --kpi-good: 47 96% 53%;
+    --kpi-warning: 38 92% 50%;
+    --kpi-critical: 0 84% 60%;
+
+    /* Chart Colors */
+    --chart-1: 220 85% 54%;
+    --chart-2: 142 71% 45%;
+    --chart-3: 38 92% 50%;
+    --chart-4: 271 81% 56%;
+    --chart-5: 0 84% 60%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(220 85% 54%), hsl(243 75% 59%));
+    --gradient-success: linear-gradient(135deg, hsl(142 71% 45%), hsl(142 71% 55%));
+    --gradient-dashboard: linear-gradient(180deg, hsl(240 10% 98%), hsl(240 5% 96%));
+
+    /* Shadows */
+    --shadow-card: 0 1px 3px 0 hsl(240 6% 90% / 0.1), 0 1px 2px -1px hsl(240 6% 90% / 0.1);
+    --shadow-kpi: 0 4px 6px -1px hsl(220 85% 54% / 0.1), 0 2px 4px -2px hsl(220 85% 54% / 0.1);
+
+    /* Animations and Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.15s ease-out;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark theme - Professional executive dark mode */
+    --background: 240 10% 9%;
+    --foreground: 240 5% 96%;
+
+    --card: 240 15% 12%;
+    --card-foreground: 240 5% 96%;
+
+    --popover: 240 15% 12%;
+    --popover-foreground: 240 5% 96%;
+
+    --primary: 220 85% 54%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 220 85% 48%;
+
+    --secondary: 240 8% 20%;
+    --secondary-foreground: 240 5% 84%;
+
+    --muted: 240 8% 20%;
+    --muted-foreground: 240 5% 65%;
+
+    --accent: 220 85% 54%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 240 8% 20%;
+    --input: 240 8% 20%;
+    --ring: 220 85% 54%;
+
+    /* Executive Dashboard Dark Colors */
+    --dashboard-bg: 240 10% 9%;
+    --dashboard-sidebar: 240 15% 15%;
+    --dashboard-sidebar-foreground: 240 5% 84%;
+    
+    /* KPI Colors remain the same for consistency */
+    --kpi-excellent: 142 71% 45%;
+    --kpi-good: 47 96% 53%;
+    --kpi-warning: 38 92% 50%;
+    --kpi-critical: 0 84% 60%;
+
+    /* Chart Colors */
+    --chart-1: 220 85% 54%;
+    --chart-2: 142 71% 45%;
+    --chart-3: 38 92% 50%;
+    --chart-4: 271 81% 56%;
+    --chart-5: 0 84% 60%;
+    /* Sidebar colors update for dark theme */
+    --sidebar-background: 240 15% 15%;
+    --sidebar-foreground: 240 5% 84%;
+    --sidebar-primary: 220 85% 54%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 8% 20%;
+    --sidebar-accent-foreground: 240 5% 84%;
+    --sidebar-border: 240 8% 20%;
+    --sidebar-ring: 220 85% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
